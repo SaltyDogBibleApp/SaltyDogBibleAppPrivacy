@@ -82,5 +82,5 @@ When we make changes, we will update the **“Last updated”** date at the top 
 
 If you have any questions or concerns about this Privacy Policy or how the App handles your data, please contact:
 
-**Email:** [YOUR CONTACT EMAIL]  
+**Email:** SaltyDogBibleApp@gmail.com  
 **App:** Salty Dog Bible (iOS)
